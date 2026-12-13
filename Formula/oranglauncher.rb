@@ -7,13 +7,13 @@ class Oranglauncher < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/Orang-Studio/OrangLaunch/releases/download/10.0.0/launcher_x64_linux_10.0.0.tar.gz"
-      sha256 "ed0e43ab986fb1e71123391c1abfa8591b45a15c601176c6ba6f8701727d331e"
+      url "https://github.com/Orang-Studio/OrangLaunch/releases/download/10.1.0/launcher_x64_linux_10.1.0.tar.gz"
+      sha256 "59e2561639bc917914b70acb63ae643294852975d26763d1e448a65c94a288a7"
     end
 
     on_arm do
-      url "https://github.com/Orang-Studio/OrangLaunch/releases/download/10.0.0/launcher_arm64_linux_10.0.0.tar.gz"
-      sha256 "081d5c6a1778d6f4742e49b1a8f54c8825225d75d61df4abd30b599830da49ad"
+      url "https://github.com/Orang-Studio/OrangLaunch/releases/download/10.1.0/launcher_arm64_linux_10.1.0.tar.gz"
+      sha256 "3c76316dbb78e8d229e6aa2895c16a84d28312ba8622167005a1648cb72896ce"
     end
 
     depends_on "alsa-lib"

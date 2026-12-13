@@ -1,9 +1,9 @@
 cask "oranglauncher" do
   arch arm: "arm64", intel: "x64"
 
-  version "10.0.0"
-  sha256 arm:   "cbc453cdf101d1aa88224a934d6940dfa23487ee3cc0c9f7fae6aff557feb9be",
-         intel: "aa19e17821731033da0e39b017f1390451829d8e1a440ff95d25b2d0e2a7e936"
+  version "10.1.0"
+  sha256 arm:   "ba81a07624710e602a799b3d16cf8e86c5dc63cd7b9d48d00a7262238f513627",
+         intel: "a185c958652e8a7e7490bfd3f6b0e19a24f7095d60f602d73ec074063aa636b8"
 
   url "https://github.com/Orang-Studio/OrangLaunch/releases/download/#{version}/OrangLauncher-#{version}-#{arch}.dmg"
   name "OrangLauncher"
